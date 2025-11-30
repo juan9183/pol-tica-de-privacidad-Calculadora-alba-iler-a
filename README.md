@@ -1,1 +1,0 @@
-# pol-tica-de-privacidad-Calculadora-alba-iler-a
